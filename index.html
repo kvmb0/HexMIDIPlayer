@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hex MIDI Player</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: radial-gradient(circle at top, #1e1035 0%, #0b0714 70%);
+        color: #f3e8ff;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        padding: 20px;
+      }
+      .card {
+        background: rgba(25, 15, 45, 0.75);
+        border: 1px solid rgba(168, 85, 247, 0.3);
+        box-shadow: 0 0 40px rgba(139, 92, 246, 0.25);
+        backdrop-filter: blur(12px);
+        border-radius: 20px;
+        padding: 40px 32px;
+        max-width: 440px;
+        width: 100%;
+        text-align: center;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(168, 85, 247, 0.15);
+        color: #d8b4fe;
+        border: 1px solid rgba(168, 85, 247, 0.4);
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        padding: 4px 12px;
+        border-radius: 999px;
+        margin-bottom: 16px;
+      }
+      h1 {
+        font-size: 30px;
+        font-weight: 700;
+        margin-bottom: 12px;
+        background: linear-gradient(90deg, #fff, #c084fc);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      p {
+        color: #a78bfa;
+        font-size: 15px;
+        line-height: 1.5;
+        margin-bottom: 28px;
+      }
+      .actions {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .btn {
+        display: inline-block;
+        width: 100%;
+        padding: 13px 20px;
+        background: linear-gradient(135deg, #7c3aed, #9333ea);
+        color: #fff;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 15px;
+        border-radius: 12px;
+        transition: transform 0.15s ease, box-shadow 0.15s ease;
+        box-shadow: 0 4px 20px rgba(124, 58, 237, 0.4);
+      }
+      .btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 25px rgba(168, 85, 247, 0.6);
+      }
+      .btn-secondary {
+        background: rgba(168, 85, 247, 0.12);
+        border: 1px solid rgba(168, 85, 247, 0.35);
+        color: #e9d5ff;
+        box-shadow: none;
+      }
+      .btn-secondary:hover {
+        background: rgba(168, 85, 247, 0.22);
+        box-shadow: 0 4px 15px rgba(139, 92, 246, 0.25);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="badge">Android Black MIDI</div>
+      <h1>Hex MIDI Player</h1>
+      <p>Black MIDI-плеер для Android с поддержкой огромных MIDI-файлов. Скачайте актуальный APK со страницы релизов.</p>
+      <div class="actions">
+        <a class="btn" href="https://github.com/kvmb0/HexMIDIPlayer/releases/download/1.0.0/com.example.hello_1.0.apk">Скачать последний релиз</a>
+        <a class="btn btn-secondary" href="https://github.com/kvmb0/HexMIDIPlayer">Открыть репозиторий GitHub</a>
+      </div>
+    </div>
+  </body>
+</html>
